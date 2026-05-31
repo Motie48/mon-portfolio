@@ -293,3 +293,133 @@ h2 {
 .project-card:hover .project-img {
   transform: scale(1.03);
 }
+/* ===== ANIMATION AU SCROLL ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ===== TIMELINE EXPÉRIENCES ===== */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  text-align: left;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, #7c3aed, transparent);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+  padding-left: 2rem;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -2.4rem;
+  top: 0.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #7c3aed;
+  box-shadow: 0 0 10px #7c3aed;
+}
+
+.timeline-date {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: #a78bfa;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e0d8ff;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-company {
+  font-size: 0.85rem;
+  color: #a78bfa;
+  margin-bottom: 0.6rem;
+}
+
+.timeline-content p {
+  font-size: 0.88rem;
+  color: rgba(200, 190, 255, 0.55);
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== FORMULAIRE CONTACT ===== */
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(10, 8, 30, 0.8);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 8px;
+  padding: 0.9rem 1.2rem;
+  color: #e0d8ff;
+  font-size: 0.9rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #a78bfa;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(200, 190, 255, 0.3);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+}
+
+.form-status {
+  font-size: 0.85rem;
+  color: #a78bfa;
+  min-height: 1.2rem;
+}

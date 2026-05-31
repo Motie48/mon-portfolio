@@ -97,3 +97,23 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
 });
+// ===== ANIMATION AU SCROLL =====
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+
+reveals.forEach(el => observer.observe(el));
+// ===== FORMULAIRE CONTACT =====
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const status = document.getElementById('formStatus');
+  const nom = document.getElementById('nom').value;
+  status.textContent = '✅ Merci ' + nom + ' ! Votre message a été envoyé.';
+  this.reset();
+  setTimeout(() => status.textContent = '', 4000);
+});

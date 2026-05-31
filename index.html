@@ -16,6 +16,7 @@
   <span class="logo">Motie.dev</span>
   <ul>
     <li><a href="#apropos">À propos</a></li>
+    <li><a href="#experiences">Expériences</a></li>
     <li><a href="#competences">Compétences</a></li>
     <li><a href="#projets">Projets</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -29,28 +30,85 @@
   <p>Double diplômé Master 2 MIAGE · Passionné par le web performant et l'automatisation cloud.</p>
   <div class="hero-btns">
     <a href="#projets" class="btn">Voir mes projets</a>
-    <a href="#contact" class="btn btn-outline">Me contacter</a>
+    <a href="assets/CV_Motie-EL-BEKKAOUI.pdf" download class="btn btn-outline">📄 Télécharger mon CV</a>
   </div>
 </section>
 
 <!-- À propos -->
-<section id="apropos">
+<section id="apropos" class="reveal">
   <div class="section-inner">
     <p class="section-tag">// à propos</p>
     <h2>Qui suis-je ?</h2>
     <p class="about-text">
-      Ingénieur en Génie Logiciel, je combine des compétences en développement Full-Stack, DevOps et Data Engineering.
+      Ingénieur en Génie Logiciel et double diplômé Master 2 MIAGE (École High Tech Rabat & Université Claude Bernard Lyon 1),
+      je combine des compétences en développement Full-Stack, DevOps et Data Engineering.
       Passionné par la conception d'applications web performantes et l'automatisation des infrastructures cloud,
       j'ai développé des projets complets allant du front-end au déploiement en production.
     </p>
   </div>
 </section>
 
+<!-- Expériences -->
+<section id="experiences" class="reveal">
+  <div class="section-inner">
+    <p class="section-tag">// expériences</p>
+    <h2>Parcours professionnel</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date">02/2025 – 08/2025</div>
+        <div class="timeline-content">
+          <h3>Stage PFE – Data & BI / Machine Learning</h3>
+          <p class="timeline-company">Paris (à distance)</p>
+          <p>Pipeline de collecte multi-sources (TomTom, OpenWeather, OpenStreetMap), modélisation PostgreSQL, conteneurisation Docker, dashboards interactifs. Amélioration de la précision du modèle de 20%.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Docker</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">06/2024 – 09/2024</div>
+        <div class="timeline-content">
+          <h3>Stage Développement Web</h3>
+          <p class="timeline-company">Technologica · Oujda, Maroc</p>
+          <p>Refonte du site vitrine — personnalisation WordPress, intégration contenu, optimisation SEO. Amélioration du SEO de 60%.</p>
+          <div class="tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">SEO</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">06/2023 – 09/2023</div>
+        <div class="timeline-content">
+          <h3>Stage DevOps</h3>
+          <p class="timeline-company">Avaliance · Rabat, Maroc</p>
+          <p>Automatisation des infrastructures cloud Azure, pipelines CI/CD, gestion des secrets via Azure Key Vault. Réduction du temps de déploiement de 30%.</p>
+          <div class="tags">
+            <span class="tag">Azure</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">ARM/Bicep</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- Compétences -->
-<section id="competences">
+<section id="competences" class="reveal">
   <div class="section-inner">
     <p class="section-tag">// compétences</p>
-    <h2 >Stack technique</h2>
+    <h2>Stack technique</h2>
     <div class="skills-grid">
       <div class="skill">Next.js</div>
       <div class="skill">React.js</div>
@@ -73,15 +131,14 @@
 </section>
 
 <!-- Projets -->
-<section id="projets">
+<section id="projets" class="reveal">
   <div class="section-inner">
     <p class="section-tag">// projets</p>
     <h2>Mes réalisations</h2>
     <div class="projects-grid">
 
       <div class="project-card">
-          <img src="assets/mb-pharma-solutions.vercel.app_pharmacies.png" alt="MB Pharma Solutions" class="project-img" />
-
+        <img src="assets/mb-pharma-solutions.vercel.app_pharmacies.png" alt="MB Pharma Solutions" class="project-img" />
         <p class="project-num">01</p>
         <h3>MB Pharma Solutions</h3>
         <p>SaaS complet de gestion de pharmacie — 4 684 médicaments, IA prédictive de rupture de stock, interface FR/AR, mode offline/cloud.</p>
@@ -95,8 +152,7 @@
       </div>
 
       <div class="project-card">
-          <img src="assets/kine-pro.vercel.app_dashboard.png" alt="KinéPro" class="project-img" />
-
+        <img src="assets/kine-pro.vercel.app_dashboard.png" alt="KinéPro" class="project-img" />
         <p class="project-num">02</p>
         <h3>KinéPro</h3>
         <p>Application web médicale pour la gestion d'un cabinet de kinésithérapie — patients, séances, RDV, comptes rendus Word, contrôle d'accès par rôle.</p>
@@ -110,8 +166,7 @@
       </div>
 
       <div class="project-card">
-          <img src="assets/stock.png" alt="Gestion de Stock Parapharmacie" class="project-img" />
-
+        <img src="assets/stock.png" alt="Gestion de Stock Parapharmacie" class="project-img" />
         <p class="project-num">03</p>
         <h3>Gestion de Stock – Parapharmacie</h3>
         <p>Application desktop multiplateforme (Windows & macOS) — gestion produits, alertes rupture, rapports PDF/Excel, livré et installé chez le client.</p>
@@ -138,16 +193,30 @@
     </div>
   </div>
 </section>
- 
+
 <!-- Contact -->
-<section id="contact">
+<section id="contact" class="reveal">
   <div class="section-inner">
     <p class="section-tag">// contact</p>
     <h2>Travaillons ensemble</h2>
     <p class="contact-sub">Disponible pour des opportunités Fullstack, DevOps ou Data Engineering.</p>
+
+    <!-- Formulaire de contact -->
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <input type="text" id="nom" placeholder="Votre nom" required />
+        <input type="email" id="email" placeholder="Votre email" required />
+      </div>
+      <input type="text" id="sujet" placeholder="Sujet" required />
+      <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+      <button type="submit" class="btn">Envoyer le message</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
     <div class="contact-links">
-      <a href="mailto:elbekkaoui.moti@gmail.com" class="btn">elbekkaoui.moti@gmail.com</a>
-<a href="https://www.linkedin.com/in/motie-el-bekkaoui-31703b279/" target="_blank" class="btn btn-outline">LinkedIn</a>      <a href="https://github.com/Motie48" target="_blank" class="btn btn-outline">GitHub</a>
+      <a href="mailto:elbekkaoui.moti@gmail.com" class="btn btn-outline">elbekkaoui.moti@gmail.com</a>
+      <a href="https://www.linkedin.com/in/motie-el-bekkaoui-31703b279/" target="_blank" class="btn btn-outline">LinkedIn</a>
+      <a href="https://github.com/Motie48" target="_blank" class="btn btn-outline">GitHub</a>
     </div>
     <p class="contact-loc">📍 Oujda, Maroc · +212 616 055428</p>
   </div>
