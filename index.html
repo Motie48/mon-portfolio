@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motie El Bekkaoui – Portfolio</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<!-- Navigation -->
+<nav>
+  <span class="logo">Motie.dev</span>
+  <ul>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <p class="hero-label">Développeur Fullstack & DevOps</p>
+  <h1>Bonjour, je suis <span>Motie El Bekkaoui</span></h1>
+  <p>Double diplômé Master 2 MIAGE · Passionné par le web performant et l'automatisation cloud.</p>
+  <div class="hero-btns">
+    <a href="#projets" class="btn">Voir mes projets</a>
+    <a href="#contact" class="btn btn-outline">Me contacter</a>
+  </div>
+</section>
+
+<!-- À propos -->
+<section id="apropos">
+  <div class="section-inner">
+    <p class="section-tag">// à propos</p>
+    <h2>Qui suis-je ?</h2>
+    <p class="about-text">
+      Ingénieur en Génie Logiciel, je combine des compétences en développement Full-Stack, DevOps et Data Engineering.
+      Passionné par la conception d'applications web performantes et l'automatisation des infrastructures cloud,
+      j'ai développé des projets complets allant du front-end au déploiement en production.
+    </p>
+  </div>
+</section>
+
+<!-- Compétences -->
+<section id="competences">
+  <div class="section-inner">
+    <p class="section-tag">// compétences</p>
+    <h2 >Stack technique</h2>
+    <div class="skills-grid">
+      <div class="skill">Next.js</div>
+      <div class="skill">React.js</div>
+      <div class="skill">TypeScript</div>
+      <div class="skill">Tailwind CSS</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">PHP5</div>
+      <div class="skill">Python</div>
+      <div class="skill">PostgreSQL</div>
+      <div class="skill">Prisma ORM</div>
+      <div class="skill">Docker</div>
+      <div class="skill">Azure DevOps</div>
+      <div class="skill">Vercel</div>
+      <div class="skill">Machine Learning</div>
+      <div class="skill">Solidity</div>
+      <div class="skill">Selenium</div>
+      <div class="skill">Power BI</div>
+    </div>
+  </div>
+</section>
+
+<!-- Projets -->
+<section id="projets">
+  <div class="section-inner">
+    <p class="section-tag">// projets</p>
+    <h2>Mes réalisations</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+          <img src="assets/mb-pharma-solutions.vercel.app_pharmacies.png" alt="MB Pharma Solutions" class="project-img" />
+
+        <p class="project-num">01</p>
+        <h3>MB Pharma Solutions</h3>
+        <p>SaaS complet de gestion de pharmacie — 4 684 médicaments, IA prédictive de rupture de stock, interface FR/AR, mode offline/cloud.</p>
+        <div class="tags">
+          <span class="tag">Next.js 16</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Prisma</span>
+        </div>
+        <a href="https://mb-pharma-solutions.vercel.app/login" target="_blank">Voir la démo →</a>
+      </div>
+
+      <div class="project-card">
+          <img src="assets/kine-pro.vercel.app_dashboard.png" alt="KinéPro" class="project-img" />
+
+        <p class="project-num">02</p>
+        <h3>KinéPro</h3>
+        <p>Application web médicale pour la gestion d'un cabinet de kinésithérapie — patients, séances, RDV, comptes rendus Word, contrôle d'accès par rôle.</p>
+        <div class="tags">
+          <span class="tag">Next.js</span>
+          <span class="tag">React</span>
+          <span class="tag">NextAuth.js</span>
+          <span class="tag">Neon</span>
+        </div>
+        <a href="https://kine-pro.vercel.app/login" target="_blank">Voir la démo →</a>
+      </div>
+
+      <div class="project-card">
+          <img src="assets/stock.png" alt="Gestion de Stock Parapharmacie" class="project-img" />
+
+        <p class="project-num">03</p>
+        <h3>Gestion de Stock – Parapharmacie</h3>
+        <p>Application desktop multiplateforme (Windows & macOS) — gestion produits, alertes rupture, rapports PDF/Excel, livré et installé chez le client.</p>
+        <div class="tags">
+          <span class="tag">Electron</span>
+          <span class="tag">React</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Vite</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <p class="project-num">04</p>
+        <h3>Broker Ethereum</h3>
+        <p>Plateforme web de gestion de cryptomonnaies (Bitcoin, Ethereum, Litecoin) avec smart contracts, portefeuilles électroniques et chiffrement.</p>
+        <div class="tags">
+          <span class="tag">Solidity</span>
+          <span class="tag">React</span>
+          <span class="tag">ethers.js</span>
+          <span class="tag">MetaMask</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-tag">// contact</p>
+    <h2>Travaillons ensemble</h2>
+    <p class="contact-sub">Disponible pour des opportunités Fullstack, DevOps ou Data Engineering.</p>
+    <div class="contact-links">
+      <a href="mailto:elbekkaoui.moti@gmail.com" class="btn">elbekkaoui.moti@gmail.com</a>
+<a href="https://www.linkedin.com/in/motie-el-bekkaoui-31703b279/" target="_blank" class="btn btn-outline">LinkedIn</a>      <a href="https://github.com/Motie48" target="_blank" class="btn btn-outline">GitHub</a>
+    </div>
+    <p class="contact-loc">📍 Oujda, Maroc · +212 616 055428</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
